@@ -1,0 +1,4 @@
+resources:
+  - ns.yaml
+  - ps-dash-config-sealed.yaml
+  - frontend.yaml

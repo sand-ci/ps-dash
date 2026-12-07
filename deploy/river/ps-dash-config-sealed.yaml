@@ -1,0 +1,17 @@
+apiVersion: bitnami.com/v1alpha1
+kind: SealedSecret
+metadata:
+  creationTimestamp: null
+  name: ps-dash-config
+  namespace: perfsonar-platform
+spec:
+  encryptedData:
+    conf: AgB32IeXtKgaJczYbMamGCHxfBfpgPPAwcOP2yc74vCeh0gXrzC6gnpZAvXilWW+8IYw69Z9Ts25fVLhCdaMBNtey3cw63r4umnWBENJ1f0eiuqPbts7fBnD8tgW1NCthNHrmLFryYHQsa1t189YqJ7+yC8upy890Z7KWXYrcGxac7WdITkFNdHM+IIIOFzjFEBEuTnuA1YYHBWvOPqMbgisCgQW7ZlceCsT2Wq20j2XorvnwLKsitWcYcel9l6BC52gLoF5OUWnnfhtRmBB5PNb7y4mDibm3LyAoMe5i688eLzOmyP3LIbZvRnMhxUZsuHCVI6Z4yYFXsKopINdwAXDOHnlDIdhfBxTXirMcVMts9K5Vborh1BqyIUJEsTUuoDRgGnE9adGup+q4QkecWEBUJls+Mr7rRUguIsg9yk17+IR6lmsMRyeF1Cg5QmfwLZh6b08UIjUh9CcntQjT5iQ42rHWCbZEonzuYVkcLNZdGPgHOzsbhkEQLZtYffGEDrFosGVSuUkjXqsduLJaEjtJMteqGnYt6msh4AkOwKtShCJhUPrywrGwuMWBv09FQzWEbHqksqG/v7GchqhaBOY85m3Qhm7amH4Yt3KLdwXU6BCpTSwIAFhEiVuYjOknLqtXvl1zfl37Fz5SkDYtG+zCh0buObDEnC0KCTR/xKRysrbw79xApOKAR+O487gIhM4B94Q8lnBnrzDePm7SIe6M+lAV7/WW4wvviF9AQEiR26pib3ruXLvb5F1LhnHozRWdNtx9rDK9Dr1rH2WW5CLEe+yb2HaGUKSQwqTyewztxpu3+WX/uZwrzKAP1VKrR8xnsb8PKisz0E=
+  template:
+    data: null
+    metadata:
+      creationTimestamp: null
+      name: ps-dash-config
+      namespace: perfsonar-platform
+    type: Opaque
+
